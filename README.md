@@ -48,9 +48,9 @@
 
    ```bash
    #http
-   git clone https://github.com/asmaahamid02/PRODIGY_FS_01.git
+   git clone https://github.com/asmaahamid02/SecureMe.git
    #ssh
-   git clone git@github.com:asmaahamid02/PRODIGY_FS_01.git
+   git clone git@github.com:asmaahamid02/SecureMe.git
    ```
 
 2. **Install dependencies:**
